@@ -25,7 +25,7 @@ Bạn bè không cần cài đặt thêm công cụ lập trình nào:
 1. Tải bản *Doki Doki Literature Club!* miễn phí (nền tảng Ren'Py 6.99.12).
 2. Tải hoặc clone kho lưu trữ này:
    ```bash
-   git clone <URL_REPO>
+   git clone https://github.com/phongrlotv123-art/ddlc-khkt-visual-novel.git
    ```
 3. Chép toàn bộ nội dung trong kho (`game/`, `Ảnh nhân vật/`, `generated_assets/`, `Thoại Nhân Vật/`, `tools/`) đè vào thư mục gốc của DDLC (nơi có `DDLC.exe` / `DDLC.sh`).
 4. Khởi chạy `DDLC.exe` hoặc `./DDLC.sh`.
