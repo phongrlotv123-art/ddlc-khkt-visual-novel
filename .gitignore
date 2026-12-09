@@ -1,0 +1,25 @@
+# Dữ liệu người tham gia, file lưu game & log cục bộ (không đưa lên Git)
+research_data/
+game/research_data/
+game/saves/
+game/cache/
+game/firstrun
+
+# Mã biên dịch Ren'Py & file nhị phân dung lượng lớn gốc của DDLC
+game/*.rpyc
+*.rpyc
+*.pyo
+*.pyc
+game/*.rpa
+*.rpa
+
+# Log, traceback, tệp tạm & biến môi trường
+log.txt
+traceback.txt
+errors.txt
+.env
+*.zip
+*.tar.gz
+__pycache__/
+.DS_Store
+Thumbs.db
